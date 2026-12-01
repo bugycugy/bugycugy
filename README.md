@@ -1,15 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:182B45,100:6C8EBF&height=200&section=header&text=BU%C4%9ERA%20%C3%87A%C4%9ELAR&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20%7C%20Creativity%20%7C%20Innovation&descSize=15&descAlignY=60" alt="Buğra Çağlar - Technology, Creativity, Innovation" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:182B45,100:6C8EBF&height=160&section=header&text=BU%C4%9ERA%20%C3%87A%C4%9ELAR&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20%7C%20Creativity%20%7C%20Innovation&descSize=15&descAlignY=60" alt="Buğra Çağlar - Technology, Creativity, Innovation" width="100%" />
 </p>
 
 <p align="center">
   <strong>Technology meets creativity. Precision meets passion.</strong><br/>
   <sub>Teknoloji yaratıcılıkla, hassasiyet tutkuyla buluşuyor.</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Brand-97bug-182B45?style=for-the-badge&logo=github&logoColor=white" alt="97bug" />
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-6C8EBF?style=for-the-badge" alt="Focus: Artificial Intelligence" />
 </p>
 
 ---
@@ -43,16 +38,6 @@
 
 ---
 
-## 🛠️ Tools & Fields | Araçlar ve Alanlar
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge" alt="Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/AI%20Tools-182B45?style=for-the-badge&logo=googlegemini&logoColor=8E75FF" alt="AI Tools" />
-  <img src="https://img.shields.io/badge/Electronics-0D1117?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Electronics" />
-</p>
-
----
-
 ## 🏢 97bug · Technology & Creativity
 
 **97bug** is the umbrella name for the things I build.<br/>
@@ -69,15 +54,7 @@
 
 ---
 
-## 🌐 Connect With Me | Bana Ulaş
-
 <p align="center">
-  <a href="https://github.com/bugycugy">
-    <img src="https://img.shields.io/badge/GitHub-bugycugy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: bugycugy" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:182B45,100:6C8EBF&height=100&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:182B45,100:6C8EBF&height=60&section=footer" alt="" width="100%" />
   <sub>Designed with curiosity, passion & a little bit of caffeine. ☕<br/>© Buğra Çağlar · 97bug</sub>
 </p>
